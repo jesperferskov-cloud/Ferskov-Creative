@@ -1,0 +1,6 @@
+{
+  "name": "Ferskov Control",
+  "description": "Projekt- og domæneregister til styring af websites, web apps, mobil apps, MVP'er og Simply.com-fornyelser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
